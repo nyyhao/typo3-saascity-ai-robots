@@ -1,0 +1,50 @@
+{
+    "name": "saascity/typo3-ai-robots",
+    "description": "TYPO3 CMS extension that serves clean, configurable AI crawler robots.txt directives for GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, and other LLM agents.",
+    "type": "typo3-cms-extension",
+    "license": "MIT",
+    "homepage": "https://saascity.io/free-tools/robots-txt-generator",
+    "keywords": [
+        "typo3",
+        "typo3-cms",
+        "robots-txt",
+        "ai-crawlers",
+        "gptbot",
+        "claudebot",
+        "perplexitybot",
+        "seo",
+        "geo"
+    ],
+    "authors": [
+        {
+            "name": "SaaSCity",
+            "homepage": "https://saascity.io"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/nyyhao/typo3-saascity-ai-robots/issues",
+        "source": "https://github.com/nyyhao/typo3-saascity-ai-robots",
+        "docs": "https://saascity.io/free-tools/robots-txt-generator"
+    },
+    "require": {
+        "php": "^8.1",
+        "psr/http-message": "^1.1 || ^2.0",
+        "psr/http-server-handler": "^1.0",
+        "psr/http-server-middleware": "^1.0",
+        "typo3/cms-core": "^12.4 || ^13.0",
+        "typo3/cms-frontend": "^12.4 || ^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SaaSCity\\AiRobots\\": "Classes/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "saascity_ai_robots"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

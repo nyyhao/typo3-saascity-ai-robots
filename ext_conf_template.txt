@@ -1,0 +1,14 @@
+# cat=basic/enable; type=boolean; label=Enable AI robots.txt middleware
+enabled = 1
+
+# cat=basic/preset; type=options[Allow AI search & block training=allow-search-block-training,Allow all AI crawlers=allow-all,Block all AI crawlers=block-all]; label=Default AI crawler preset
+preset = allow-search-block-training
+
+# cat=basic/merge; type=boolean; label=Append AI directives to existing robots.txt response
+appendToExisting = 1
+
+# cat=basic/paths; type=string; label=Comma-separated restricted paths for allowed AI crawlers
+disallowPaths = /typo3/,/typo3conf/
+
+# cat=basic/sitemap; type=string; label=Optional Sitemap URL to include if missing
+sitemapUrl =
